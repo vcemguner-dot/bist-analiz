@@ -1,17 +1,17 @@
 {
-  "nakit": 83.79246292114476,
+  "nakit": 187.3924629211433,
   "pozisyonlar": {
     "THYAO": {
       "lot": 103,
       "maliyet": 287.5
     },
-    "FROTO": {
-      "lot": 342,
-      "maliyet": 65.8
-    },
     "BIMAS": {
       "lot": 70,
       "maliyet": 373.0
+    },
+    "ASELS": {
+      "lot": 64,
+      "maliyet": 350.0
     }
   }
 }
