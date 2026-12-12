@@ -1,38 +1,38 @@
-# Bot Gun Sonu Raporu — 2026-12-10
+# Bot Gun Sonu Raporu — 2026-12-12
 
 ## Ozet
-- **Portfoy degeri:** 80,873 TL
-- **Gunluk degisim:** %+1.22
-- **Toplam getiri:** %-19.13
-- **Nakit:** 187 TL
+- **Portfoy degeri:** 81,249 TL
+- **Gunluk degisim:** %+0.47
+- **Toplam getiri:** %-18.75
+- **Nakit:** 25 TL
 
 ## Bugunku islemler
-- **[SAT] FROTO** 342 lot @ 65.8 TL — ilk 3 disina dustu; gerceklesen K/Z %+0.0
-- **[AL] ASELS** 64 lot @ 350.0 TL — ilk 3'e girdi — Saglik guclu (Borc/Ozk 0.72, z+0.9), Momentum guclu (%-3, z+0.6); skor +0.13
+- **[SAT] ASELS** 64 lot @ 350.0 TL — ilk 3 disina dustu; gerceklesen K/Z %+0.0
+- **[AL] FROTO** 361 lot @ 62.5 TL — ilk 3'e girdi — Kalite cok guclu (ROE %34, z+2.5), Deger cok guclu (F/K 4.2, z+1.2); skor +0.48
 
 ## Mevcut pozisyonlar — neden elimizde?
-### THYAO — 103 lot, K/Z %+7.7 (skor +1.31)
-- Deger cok guclu (F/K 2.9, z+2.3)
-- Momentum cok guclu (%13, z+2.3)
+### THYAO — 103 lot, K/Z %+9.2 (skor +1.19)
+- Deger cok guclu (F/K 3.1, z+2.6)
+- Momentum cok guclu (%9, z+2.2)
 
-### BIMAS — 70 lot, K/Z %+1.1 (skor +0.26)
-- DusukVol cok guclu (volatilite %30, z+1.6)
-- Trend guclu (200g'ye gore %-0, z+0.8)
+### BIMAS — 70 lot, K/Z %+0.8 (skor +0.31)
+- DusukVol cok guclu (volatilite %26, z+1.9)
+- Trend guclu (200g'ye gore %-1, z+0.7)
 
-### ASELS — 64 lot, K/Z %+0.0 (skor +0.13)
-- Saglik guclu (Borc/Ozk 0.71, z+0.9)
-- Momentum guclu (%-3, z+0.7)
+### FROTO — 361 lot, K/Z %+0.0 (skor +0.12)
+- Kalite cok guclu (ROE %87, z+2.7)
+- RSI guclu (RSI 36, z+0.9)
 
 ## Piyasa fotografi
-- THYAO: skor +1.31
-- FROTO: skor +0.30
-- BIMAS: skor +0.26
-- ASELS: skor +0.13
-- TUPRS: skor -0.03
-- TOASO: skor -0.13
-- TCELL: skor -0.17
-- MGROS: skor -0.42
-- SISE: skor -0.56
-- EREGL: skor -0.69
+- THYAO: skor +1.19
+- BIMAS: skor +0.31
+- FROTO: skor +0.12
+- TOASO: skor -0.03
+- ASELS: skor -0.04
+- TUPRS: skor -0.06
+- TCELL: skor -0.07
+- MGROS: skor -0.39
+- EREGL: skor -0.49
+- SISE: skor -0.54
 
-_Uretim: 2026-12-10 23:49 UTC · paper-trading, yatirim tavsiyesi degildir._
+_Uretim: 2026-12-12 00:20 UTC · paper-trading, yatirim tavsiyesi degildir._
