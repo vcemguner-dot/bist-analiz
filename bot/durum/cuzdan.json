@@ -1,5 +1,5 @@
 {
-  "nakit": 138.49328536987377,
+  "nakit": 55.993285369873774,
   "pozisyonlar": {
     "THYAO": {
       "lot": 103,
@@ -9,9 +9,9 @@
       "lot": 356,
       "maliyet": 60.8
     },
-    "TUPRS": {
-      "lot": 75,
-      "maliyet": 346.75
+    "TOASO": {
+      "lot": 90,
+      "maliyet": 291.75
     }
   }
 }
