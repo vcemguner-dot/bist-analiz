@@ -2950,5 +2950,21 @@
     "lot": 90,
     "fiyat": 291.75,
     "sebep": "ilk 3'e girdi — Kalite cok guclu (ROE %36, z+1.7), Momentum guclu (%5, z+1.0); skor +0.31"
+  },
+  {
+    "zaman": "2026-12-24 14:43",
+    "kod": "TOASO",
+    "aksiyon": "SAT",
+    "lot": 90,
+    "fiyat": 290.75,
+    "sebep": "ilk 3 disina dustu; gerceklesen K/Z %-0.3"
+  },
+  {
+    "zaman": "2026-12-24 14:43",
+    "kod": "ASELS",
+    "aksiyon": "AL",
+    "lot": 71,
+    "fiyat": 364.75,
+    "sebep": "ilk 3'e girdi — Saglik cok guclu (Borc/Ozk 0.71, z+1.1), Momentum guclu (%9, z+0.9); skor +0.19"
   }
 ]
