@@ -2998,5 +2998,21 @@
     "lot": 65,
     "fiyat": 393.0,
     "sebep": "ilk 3'e girdi — DusukVol cok guclu (volatilite %26, z+1.5), Trend guclu (200g'ye gore %4, z+0.8); skor +0.25"
+  },
+  {
+    "zaman": "2026-12-25 20:30",
+    "kod": "BIMAS",
+    "aksiyon": "SAT",
+    "lot": 65,
+    "fiyat": 393.0,
+    "sebep": "ilk 3 disina dustu; gerceklesen K/Z %+0.0"
+  },
+  {
+    "zaman": "2026-12-25 20:30",
+    "kod": "TOASO",
+    "aksiyon": "AL",
+    "lot": 90,
+    "fiyat": 286.5,
+    "sebep": "ilk 3'e girdi — Kalite cok guclu (ROE %41, z+1.9), Momentum cok guclu (%8, z+1.2); skor +0.71"
   }
 ]
