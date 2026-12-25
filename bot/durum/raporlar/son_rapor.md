@@ -1,40 +1,38 @@
-# Bot Gun Sonu Raporu — 2026-12-24
+# Bot Gun Sonu Raporu — 2026-12-25
 
 ## Ozet
-- **Portfoy degeri:** 83,021 TL
-- **Gunluk degisim:** %+0.22
-- **Toplam getiri:** %-16.98
-- **Nakit:** 91 TL
+- **Portfoy degeri:** 82,042 TL
+- **Gunluk degisim:** %-1.18
+- **Toplam getiri:** %-17.96
+- **Nakit:** 264 TL
 
 ## Bugunku islemler
-- **[SAT] TOASO** 90 lot @ 290.75 TL — ilk 3 disina dustu; gerceklesen K/Z %-0.3
-- **[AL] ASELS** 71 lot @ 364.75 TL — ilk 3'e girdi — Saglik cok guclu (Borc/Ozk 0.71, z+1.1), Momentum guclu (%9, z+0.9); skor +0.19
-- **[SAT] ASELS** 71 lot @ 365.25 TL — ilk 3 disina dustu; gerceklesen K/Z %+0.1
-- **[AL] TOASO** 90 lot @ 290.75 TL — ilk 3'e girdi — Kalite cok guclu (ROE %57, z+1.6), Momentum cok guclu (%11, z+1.2); skor +0.21
+- **[SAT] TOASO** 90 lot @ 285.75 TL — ilk 3 disina dustu; gerceklesen K/Z %-1.7
+- **[AL] BIMAS** 65 lot @ 393.0 TL — ilk 3'e girdi — DusukVol cok guclu (volatilite %26, z+1.5), Trend guclu (200g'ye gore %4, z+0.8); skor +0.25
 
 ## Mevcut pozisyonlar — neden elimizde?
-### THYAO — 103 lot, K/Z %+18.3 (skor +1.28)
-- Deger cok guclu (F/K 3.2, z+2.2)
-- Momentum cok guclu (%20, z+1.9)
+### THYAO — 103 lot, K/Z %+17.0 (skor +1.31)
+- Deger cok guclu (F/K 3.1, z+2.2)
+- Momentum cok guclu (%17, z+2.0)
 
-### FROTO — 356 lot, K/Z %+0.3 (skor +0.30)
-- RSI cok guclu (RSI 29, z+2.0)
+### FROTO — 356 lot, K/Z %-0.3 (skor +0.30)
+- RSI cok guclu (RSI 32, z+2.3)
 - Kalite cok guclu (ROE %22, z+2.0)
 
-### TOASO — 90 lot, K/Z %+0.0 (skor +0.14)
-- Momentum cok guclu (%11, z+1.2)
-- Trend guclu (200g'ye gore %5, z+0.8)
+### BIMAS — 65 lot, K/Z %+0.0 (skor +0.25)
+- DusukVol cok guclu (volatilite %26, z+1.5)
+- Trend guclu (200g'ye gore %4, z+0.8)
 
 ## Piyasa fotografi
-- THYAO: skor +1.28
+- THYAO: skor +1.31
 - FROTO: skor +0.30
-- ASELS: skor +0.21
-- BIMAS: skor +0.15
-- TOASO: skor +0.14
-- TUPRS: skor -0.10
-- TCELL: skor -0.21
-- MGROS: skor -0.47
-- SISE: skor -0.48
+- BIMAS: skor +0.25
+- TOASO: skor +0.16
+- ASELS: skor +0.08
+- TUPRS: skor -0.11
+- TCELL: skor -0.24
+- MGROS: skor -0.46
+- SISE: skor -0.47
 - EREGL: skor -0.82
 
-_Uretim: 2026-12-24 20:33 UTC · paper-trading, yatirim tavsiyesi degildir._
+_Uretim: 2026-12-25 14:36 UTC · paper-trading, yatirim tavsiyesi degildir._
