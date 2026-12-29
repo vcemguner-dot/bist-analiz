@@ -1,37 +1,38 @@
-# Bot Gun Sonu Raporu — 2026-12-28
+# Bot Gun Sonu Raporu — 2026-12-29
 
 ## Ozet
-- **Portfoy degeri:** 81,475 TL
-- **Gunluk degisim:** %-0.70
-- **Toplam getiri:** %-18.52
-- **Nakit:** 24 TL
+- **Portfoy degeri:** 83,439 TL
+- **Gunluk degisim:** %+2.41
+- **Toplam getiri:** %-16.56
+- **Nakit:** 401 TL
 
 ## Bugunku islemler
-- Bugun islem yapilmadi; pozisyonlar korundu.
+- **[SAT] FROTO** 356 lot @ 61.95 TL — ilk 3 disina dustu; gerceklesen K/Z %+1.9
+- **[AL] BIMAS** 53 lot @ 409.0 TL — ilk 3'e girdi — DusukVol cok guclu (volatilite %30, z+1.2), Trend guclu (200g'ye gore %8, z+0.8); skor +0.19
 
 ## Mevcut pozisyonlar — neden elimizde?
-### THYAO — 103 lot, K/Z %+16.0 (skor +1.13)
-- Deger cok guclu (F/K 3.1, z+2.1)
-- Momentum cok guclu (%14, z+1.7)
+### THYAO — 103 lot, K/Z %+16.9 (skor +1.22)
+- Deger cok guclu (F/K 3.1, z+2.3)
+- Momentum cok guclu (%15, z+1.6)
 
-### FROTO — 356 lot, K/Z %-1.7 (skor +0.48)
-- Kalite cok guclu (ROE %34, z+2.5)
-- RSI cok guclu (RSI 32, z+2.3)
+### TOASO — 90 lot, K/Z %+3.8 (skor +0.19)
+- Momentum cok guclu (%12, z+1.4)
+- Trend guclu (200g'ye gore %7, z+0.7)
 
-### TOASO — 90 lot, K/Z %+0.2 (skor +0.14)
-- Momentum cok guclu (%11, z+1.5)
-- Trend guclu (200g'ye gore %3, z+0.7)
+### BIMAS — 53 lot, K/Z %+0.0 (skor +0.24)
+- DusukVol cok guclu (volatilite %30, z+1.2)
+- Trend guclu (200g'ye gore %8, z+0.8)
 
 ## Piyasa fotografi
-- THYAO: skor +1.13
-- FROTO: skor +0.48
-- BIMAS: skor +0.16
-- TOASO: skor +0.14
-- ASELS: skor +0.08
-- TUPRS: skor -0.04
-- TCELL: skor -0.22
-- SISE: skor -0.44
-- MGROS: skor -0.52
-- EREGL: skor -0.77
+- THYAO: skor +1.22
+- FROTO: skor +0.31
+- BIMAS: skor +0.24
+- TOASO: skor +0.19
+- ASELS: skor +0.14
+- TUPRS: skor -0.06
+- TCELL: skor -0.26
+- MGROS: skor -0.48
+- SISE: skor -0.49
+- EREGL: skor -0.83
 
-_Uretim: 2026-12-28 17:40 UTC · paper-trading, yatirim tavsiyesi degildir._
+_Uretim: 2026-12-29 15:48 UTC · paper-trading, yatirim tavsiyesi degildir._

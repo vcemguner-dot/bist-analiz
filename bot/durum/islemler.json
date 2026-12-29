@@ -3014,5 +3014,21 @@
     "lot": 90,
     "fiyat": 286.5,
     "sebep": "ilk 3'e girdi — Kalite cok guclu (ROE %41, z+1.9), Momentum cok guclu (%8, z+1.2); skor +0.71"
+  },
+  {
+    "zaman": "2026-12-29 15:43",
+    "kod": "FROTO",
+    "aksiyon": "SAT",
+    "lot": 356,
+    "fiyat": 61.95,
+    "sebep": "ilk 3 disina dustu; gerceklesen K/Z %+1.9"
+  },
+  {
+    "zaman": "2026-12-29 15:43",
+    "kod": "BIMAS",
+    "aksiyon": "AL",
+    "lot": 53,
+    "fiyat": 409.0,
+    "sebep": "ilk 3'e girdi — DusukVol cok guclu (volatilite %30, z+1.2), Trend guclu (200g'ye gore %8, z+0.8); skor +0.19"
   }
 ]
