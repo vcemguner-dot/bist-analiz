@@ -1,38 +1,38 @@
-# Bot Gun Sonu Raporu — 2026-12-29
+# Bot Gun Sonu Raporu — 2026-12-30
 
 ## Ozet
-- **Portfoy degeri:** 83,439 TL
-- **Gunluk degisim:** %+2.41
-- **Toplam getiri:** %-16.56
-- **Nakit:** 401 TL
+- **Portfoy degeri:** 84,234 TL
+- **Gunluk degisim:** %+0.95
+- **Toplam getiri:** %-15.77
+- **Nakit:** 29 TL
 
 ## Bugunku islemler
-- **[SAT] FROTO** 356 lot @ 61.95 TL — ilk 3 disina dustu; gerceklesen K/Z %+1.9
-- **[AL] BIMAS** 53 lot @ 409.0 TL — ilk 3'e girdi — DusukVol cok guclu (volatilite %30, z+1.2), Trend guclu (200g'ye gore %8, z+0.8); skor +0.19
+- **[SAT] TOASO** 90 lot @ 300.5 TL — ilk 3 disina dustu; gerceklesen K/Z %+4.9
+- **[AL] FROTO** 444 lot @ 61.75 TL — ilk 3'e girdi — Kalite cok guclu (ROE %22, z+2.0), RSI cok guclu (RSI 47, z+1.9); skor +0.30
 
 ## Mevcut pozisyonlar — neden elimizde?
-### THYAO — 103 lot, K/Z %+16.9 (skor +1.22)
-- Deger cok guclu (F/K 3.1, z+2.3)
-- Momentum cok guclu (%15, z+1.6)
+### THYAO — 103 lot, K/Z %+19.0 (skor +1.26)
+- Deger cok guclu (F/K 3.2, z+2.2)
+- Momentum cok guclu (%18, z+1.8)
 
-### TOASO — 90 lot, K/Z %+3.8 (skor +0.19)
-- Momentum cok guclu (%12, z+1.4)
+### BIMAS — 53 lot, K/Z %-0.4 (skor +0.23)
+- DusukVol cok guclu (volatilite %30, z+1.2)
 - Trend guclu (200g'ye gore %7, z+0.7)
 
-### BIMAS — 53 lot, K/Z %+0.0 (skor +0.24)
-- DusukVol cok guclu (volatilite %30, z+1.2)
-- Trend guclu (200g'ye gore %8, z+0.8)
+### FROTO — 444 lot, K/Z %-0.1 (skor +0.30)
+- Kalite cok guclu (ROE %22, z+2.0)
+- RSI cok guclu (RSI 47, z+1.9)
 
 ## Piyasa fotografi
-- THYAO: skor +1.22
-- FROTO: skor +0.31
-- BIMAS: skor +0.24
+- THYAO: skor +1.26
+- FROTO: skor +0.30
+- BIMAS: skor +0.23
 - TOASO: skor +0.19
-- ASELS: skor +0.14
+- ASELS: skor +0.08
 - TUPRS: skor -0.06
 - TCELL: skor -0.26
-- MGROS: skor -0.48
-- SISE: skor -0.49
-- EREGL: skor -0.83
+- MGROS: skor -0.44
+- SISE: skor -0.48
+- EREGL: skor -0.81
 
-_Uretim: 2026-12-29 15:48 UTC · paper-trading, yatirim tavsiyesi degildir._
+_Uretim: 2026-12-30 14:56 UTC · paper-trading, yatirim tavsiyesi degildir._
